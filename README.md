@@ -18,10 +18,10 @@
 
 ## 🚀 About Me
 
-- 🔭 Working on: **Meowing**
-- 🌱 Currently learning: **Rust, **
+- 🔭 Working on: **Bisnor**
+- 🌱 Currently learning: **Rust**
 - 📍 Based in: **United States (nope)**
-- 💬 Ask me about: A Cat from moon :)
+- 💬 Ask me about: Cats :)
 
 
 ## 🛠️ Tech Stack
