@@ -76,29 +76,6 @@
 </p>
 
 
-## 🤝 Connect with Me
-
-<p align="center">
-<a href="https://github.com/nikan48g"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
-
-
-## 📊 GitHub Stats
-
-<p align="center">
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=nikan48g&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" alt="GitHub Stats" />
-</p>
-
-</p>
-
-
-## ✨ Extra Flair
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=nikan48g&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-</p>
-
 
 ---
 
